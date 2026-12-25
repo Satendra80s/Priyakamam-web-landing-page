@@ -13,7 +13,7 @@ import { DEFAULT_SITE_DATA } from '../data/defaultData';
 import { isSupabaseConfigured, supabase } from '../lib/supabase';
 import { generateId } from '../lib/utils';
 
-const STORAGE_KEY = 'product_rise_priyanka_puthran_v3';
+const STORAGE_KEY = 'product_rise_by_priyanka_offer_v4';
 const DEMO_AUTH_KEY = 'product_rise_admin_session';
 
 export type SyncMode = 'supabase' | 'sqlite' | 'local';
@@ -355,9 +355,7 @@ export function SiteDataProvider({ children }: { children: React.ReactNode }) {
     refreshFromRemote();
   }, [refreshFromRemote]);
 
-  useEffect(() => {
-    document.title = `${data.settings.hero.brandName} ${data.settings.hero.brandTagline} — ${data.settings.hero.courseTitle}`;
-  }, [data.settings.hero.brandName, data.settings.hero.brandTagline, data.settings.hero.courseTitle]);
+  // Title is managed per-page (Home, Work With Me, Legal, Admin)
 
   const loginAdmin = useCallback(
     async (email: string, password: string) => {

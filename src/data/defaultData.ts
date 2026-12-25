@@ -1,4 +1,5 @@
 import { SiteData } from '../types/site';
+import { DEFAULT_OFFER_PLACEHOLDERS } from './offerContent';
 
 const asset = (relPath: string) => `${import.meta.env.BASE_URL}${relPath.replace(/^\/+/, '')}`;
 
@@ -276,6 +277,7 @@ export const DEFAULT_SITE_DATA: SiteData = {
         usage: 'Testimonial Card 1',
       },
     ],
+    placeholders: DEFAULT_OFFER_PLACEHOLDERS,
   },
   learningTopics: [
     {

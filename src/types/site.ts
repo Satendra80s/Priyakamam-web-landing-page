@@ -178,6 +178,8 @@ export interface MediaAsset {
   usage: string;
 }
 
+import { OfferPlaceholders } from '../data/offerContent';
+
 export interface SiteSettings {
   hero: CourseHero;
   instructor: InstructorProfile;
@@ -187,6 +189,7 @@ export interface SiteSettings {
   finalCta: FinalCtaConfig;
   footer: FooterConfig;
   mediaLibrary: MediaAsset[];
+  placeholders?: OfferPlaceholders;
 }
 
 export interface EnrollmentRecord {

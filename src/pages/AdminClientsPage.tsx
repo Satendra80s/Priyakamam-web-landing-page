@@ -44,7 +44,7 @@ export function AdminClientsPage() {
   const [newName, setNewName] = useState('');
   const [newEmail, setNewEmail] = useState('');
   const [newPhone, setNewPhone] = useState('');
-  const [newProgram, setNewProgram] = useState('Free 90-Min Live Masterclass');
+  const [newProgram, setNewProgram] = useState('Free Fit Call (30 min)');
   const [newRole, setNewRole] = useState('');
   const [newStage, setNewStage] = useState('Foundation Stage');
   const [newGoals, setNewGoals] = useState('');
@@ -464,10 +464,13 @@ export function AdminClientsPage() {
                 onChange={(e) => setNewProgram(e.target.value)}
                 className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm text-foreground outline-none focus:border-primary"
               >
-                <option value="Free 90-Min Live Masterclass">Free 90-Min Live Masterclass</option>
-                <option value="Silver — Strategy Foundations ($97–$199)">Silver — Strategy Foundations ($97–$199)</option>
-                <option value="Gold — The Ecosystem Engine ($997–$1,997)">Gold — The Ecosystem Engine ($997–$1,997)</option>
-                <option value="Diamond — Inner Circle ($5,000+)">Diamond — Inner Circle ($5,000+)</option>
+                <option value="Free Fit Call (30 min)">Free Fit Call (30 min)</option>
+                <option value="US Readiness Diagnostic">US Readiness Diagnostic</option>
+                <option value="US Market Readiness Program">US Market Readiness Program</option>
+                <option value="AI and Product Training (Teams)">AI and Product Training (Teams)</option>
+                <option value="Free Webinar: Build Your First Real AI Application">Free Webinar: Build Your First Real AI Application</option>
+                <option value="Product and Idea Workshop ($500)">Product and Idea Workshop ($500)</option>
+                <option value="Build and Launch Cohort (Waitlist)">Build and Launch Cohort (Waitlist)</option>
               </select>
             </div>
             <div className="grid gap-3 sm:grid-cols-2">

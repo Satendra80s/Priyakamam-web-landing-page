@@ -6,6 +6,7 @@ import { AdminDashboard } from './pages/AdminDashboard';
 import { AdminWebpageEditorPage } from './pages/AdminWebpageEditorPage';
 import { LandingPage } from './pages/LandingPage';
 import { PrivacyPolicyPage, TermsPage } from './pages/LegalPages';
+import { WorkWithMePage } from './pages/WorkWithMePage';
 
 export function App() {
   return (
@@ -13,6 +14,7 @@ export function App() {
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<LandingPage />} />
+          <Route path="/work-with-me" element={<WorkWithMePage />} />
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/admin/clients" element={<AdminClientsPage />} />
           <Route path="/admin/content" element={<AdminWebpageEditorPage />} />

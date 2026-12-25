@@ -68,11 +68,11 @@ export function AdminDashboard() {
                 Update Webpage Details
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Edit hero headlines, Priyanka Puthran profile, masterclass agenda, workbooks, testimonials, Silver/Gold/Diamond programs, FAQs, and media with a live side-by-side preview.
+                Fill in your <code className="rounded bg-secondary px-1 py-0.5 text-[11px] text-primary">[[PLACEHOLDER]]</code> TODO items (Calendly link, webinar date, workshop format, team training format, proof block), contact details, and portrait with live preview.
               </p>
             </div>
             <div className="mt-6 flex items-center justify-between border-t border-border pt-4 text-sm font-bold text-primary">
-              <span>{data.curriculum.length} Blocks · {data.faqs.length} FAQs · {data.testimonials.length} Stories</span>
+              <span>Home &amp; Work With Me Preview</span>
               <span className="inline-flex items-center gap-1 transition-transform group-hover:translate-x-1">
                 Open Page Editor <ArrowUpRight className="h-4 w-4" />
               </span>

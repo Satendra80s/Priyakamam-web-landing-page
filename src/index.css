@@ -21,6 +21,12 @@
   --color-accent: oklch(84% 0.17 88);
   --color-accent-bright: oklch(88% 0.16 90);
   --color-accent-foreground: oklch(27% 0.08 305);
+  --color-butter: oklch(94.5% 0.08 92);
+  --color-butter-border: oklch(84% 0.11 88);
+  --color-peach: oklch(93.5% 0.055 48);
+  --color-peach-border: oklch(84% 0.08 46);
+  --color-lavender: oklch(92.5% 0.05 304);
+  --color-lavender-border: oklch(82% 0.08 304);
   --color-border: oklch(87.5% 0.04 305);
   --color-ring: oklch(63% 0.17 310);
 }
